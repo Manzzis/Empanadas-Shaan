@@ -1770,6 +1770,11 @@ transform = Transform3D(0.99779403, -0.06638849, -1.719775e-15, 0.06638849, 0.99
 shape = SubResource("BoxShape3D_cbtat")
 debug_color = Color(0.9647059, 0, 0, 1)
 
+[node name="CollisionShape3D15" type="CollisionShape3D" parent="Fallzone" unique_id=1944318680]
+transform = Transform3D(0.048052922, -0.0031972213, -0.9988397, 0.06638849, 0.99779403, 2.3306535e-14, 0.9966363, -0.066311456, 0.04815916, 13.718971, 95.30194, 84.576126)
+shape = SubResource("BoxShape3D_cbtat")
+debug_color = Color(0.9647059, 0, 0, 1)
+
 [node name="CollisionShape3D11" type="CollisionShape3D" parent="Fallzone" unique_id=1690141126]
 transform = Transform3D(1.0000001, 0, 0, 0, 1.0000001, 0, 0, 0, 1, 37.690662, 113.70978, 67.46501)
 shape = SubResource("BoxShape3D_ddhoq")
@@ -1806,7 +1811,6 @@ shape = SubResource("BoxShape3D_xg34l")
 debug_color = Color(0.9647059, 0, 0, 1)
 
 [node name="OccluderInstance3D" type="OccluderInstance3D" parent="." unique_id=2131038652]
-visible = false
 occluder = ExtResource("13_7q12v")
 
 [node name="HUD" parent="." unique_id=1796567116 instance=ExtResource("24_emgv0")]
@@ -1816,25 +1820,25 @@ transform = Transform3D(-0.9275543, 0, -0.3736885, 0, 1, 0, 0.3736885, 0, -0.927
 fuerza_salto = 3.0
 
 [node name="Skeleton3D" parent="Personaje/ModeloPersonaje/Rig_Char" parent_id_path=PackedInt32Array(1912633892, 1634013403) index="0" unique_id=538441452]
-bones/0/position = Vector3(0.006477671, 1.1888233, -0.03)
-bones/0/rotation = Quaternion(0.09090879, -0.0005142599, -0.005630706, 0.9958432)
-bones/1/rotation = Quaternion(0.053275958, 0.001318761, 0.005496853, 0.9985639)
-bones/2/rotation = Quaternion(0.019856753, 0.010017815, 0.003202389, 0.9997475)
-bones/3/rotation = Quaternion(-0.12338205, -0.009631771, -0.0042237095, 0.9923036)
-bones/4/rotation = Quaternion(0.026765352, -0.0007471054, -0.0069100186, 0.9996177)
-bones/6/rotation = Quaternion(-0.5433674, 0.37781692, -0.117016025, 0.7404819)
-bones/7/rotation = Quaternion(-0.34593526, 0.105403244, 0.3133128, 0.8780969)
-bones/10/rotation = Quaternion(-0.55416614, -0.3613609, 0.10880706, 0.7419428)
-bones/11/rotation = Quaternion(-0.34592494, -0.105397604, -0.31330368, 0.8781048)
-bones/13/rotation = Quaternion(0.96465683, -0.07877206, 0.0052634827, 0.25140533)
-bones/14/rotation = Quaternion(0.29708496, 0.0056913453, -0.023366831, 0.9545482)
-bones/15/rotation = Quaternion(-0.62641644, -0.079409726, 0.12480841, 0.7653231)
-bones/21/rotation = Quaternion(0.9637083, 0.09001002, -0.0044435924, 0.2512865)
-bones/22/rotation = Quaternion(0.2970849, -0.0056913453, 0.023366833, 0.9545482)
-bones/23/rotation = Quaternion(-0.6264165, 0.07940976, -0.12480842, 0.7653231)
+bones/0/position = Vector3(-0.009329667, 1.1821934, -0.03)
+bones/0/rotation = Quaternion(0.081744365, 0.0006655495, 0.008114787, 0.9966201)
+bones/1/rotation = Quaternion(0.050985973, -0.0017255296, -0.007914745, 0.9986666)
+bones/2/rotation = Quaternion(0.012962517, -0.011354336, -0.004396173, 0.9998419)
+bones/3/rotation = Quaternion(-0.115980044, 0.010804489, 0.00552404, 0.9931775)
+bones/4/rotation = Quaternion(0.03397494, 0.00060088077, 0.006399798, 0.99940205)
+bones/6/rotation = Quaternion(-0.56300235, 0.3758349, -0.09632182, 0.72972506)
+bones/7/rotation = Quaternion(-0.3245712, 0.09377772, 0.29461995, 0.89390075)
+bones/10/rotation = Quaternion(-0.54795796, -0.3919723, 0.106647156, 0.73124975)
+bones/11/rotation = Quaternion(-0.3245712, -0.09377771, -0.29461995, 0.89390075)
+bones/13/rotation = Quaternion(0.9623233, -0.09232279, 0.0035109716, 0.25573075)
+bones/14/rotation = Quaternion(0.31890804, 0.0039620697, -0.022784138, 0.9475035)
+bones/15/rotation = Quaternion(-0.63335943, -0.077729374, 0.12544549, 0.75965613)
+bones/21/rotation = Quaternion(0.96368194, 0.07625361, -0.0050584166, 0.2558848)
+bones/22/rotation = Quaternion(0.31890804, -0.003962068, 0.02278414, 0.9475035)
+bones/23/rotation = Quaternion(-0.63335943, 0.077729374, -0.12544549, 0.75965613)
 
 [node name="Cabeza" parent="Personaje/ModeloPersonaje/Rig_Char/Skeleton3D" index="0" unique_id=681101347]
-transform = Transform3D(0.99990326, 0.01377768, -0.0018631155, -0.013903079, 0.99086934, -0.13410604, -1.5672995e-06, 0.13411906, 0.9909651, 0.0070212814, 2.0798316, 0.18934776)
+transform = Transform3D(0.9999169, -0.012790965, 0.0015766099, 0.012887638, 0.9918529, -0.12673545, 5.7308294e-05, 0.12674525, 0.99193525, -0.01021255, 2.0789642, 0.16621663)
 
 [node name="Camera3D" parent="Personaje/CameraComponent" parent_id_path=PackedInt32Array(1912633892, 217961962) index="0" unique_id=1786293904]
 transform = Transform3D(-0.9275533, 0.061676733, -0.36856577, 0, 0.9862856, 0.16504754, 0.3736907, 0.1530904, -0.9148325, -84.24492, 1.402245, 105.32967)
@@ -2640,7 +2644,7 @@ transform = Transform3D(0.9999918, 7.5039885e-08, -7.957311e-09, -7.5038564e-08,
 shape = SubResource("BoxShape3D_2bok1")
 
 [node name="Path3D7" type="Path3D" parent="Node3D/Z1" unique_id=2076319101]
-transform = Transform3D(0.9999981, -1.2372575e-08, -2.1307756e-10, 1.23725625e-08, 0.9994013, 0.034596216, -2.1506708e-10, -0.034596153, 0.9993995, 53.701668, 29.338753, -236.56686)
+transform = Transform3D(0.999998, -1.2372574e-08, -2.1302071e-10, 1.23725625e-08, 0.9994013, 0.034596216, -2.1512392e-10, -0.034596145, 0.99939936, 53.70166, 24.845573, -236.56683)
 curve = SubResource("Curve3D_7f4xd")
 script = ExtResource("16_qf7v0")
 desplazamiento_y = -0.1
@@ -2723,7 +2727,7 @@ mesh = SubResource("ArrayMesh_obuvc")
 shape = SubResource("ConcavePolygonShape3D_ulpx7")
 
 [node name="RailC_L5" type="MeshInstance3D" parent="Node3D/Z3" unique_id=1174885632]
-transform = Transform3D(0.99999833, -9.094947e-13, 1.2434498e-13, 0, 0.16439903, 0.98639387, -9.094947e-13, -0.9863922, 0.16439861, -2.3977776, 26.592865, -224.7991)
+transform = Transform3D(0.9999982, -9.663381e-13, 1.3500312e-13, 0, 0.16439903, 0.98639387, -9.663381e-13, -0.9863921, 0.16439858, -2.3977776, 22.099686, -224.79904)
 mesh = SubResource("ArrayMesh_obuvc")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Node3D/Z3/RailC_L5" unique_id=1171257178]
@@ -2786,23 +2790,23 @@ transform = Transform3D(0.85072404, -0.21564502, 0.5225253, 0.006172294, 0.97943
 mesh = SubResource("ArrayMesh_py86d")
 
 [node name="Plane7" type="MeshInstance3D" parent="Node3D/Z4/pared caminable test" unique_id=847855684]
-transform = Transform3D(-1, 0, -8.940697e-08, 0, 1, 0, 8.940697e-08, 0, -1, 15.484138, 0.8277402, -0.52088356)
+transform = Transform3D(-0.99712336, 0, -0.075798556, 0, 1, 0, 0.075798556, 0, -0.99712336, 15.47022, 0.15117359, -0.64599514)
 mesh = SubResource("ArrayMesh_py86d")
 
 [node name="Plane11" type="MeshInstance3D" parent="Node3D/Z4/pared caminable test" unique_id=1007011923]
-transform = Transform3D(-1, 0, -8.940697e-08, 0, 1, 0, 8.940697e-08, 0, -1, 20.88203, 3.1465397, 0.52033615)
+transform = Transform3D(-1, 0, -8.940697e-08, 0, 1, 0, 8.940697e-08, 0, -1, 20.864569, 2.9157658, 0.38739777)
 mesh = SubResource("ArrayMesh_py86d")
 
 [node name="Plane3" type="MeshInstance3D" parent="Node3D/Z4/pared caminable test" unique_id=300091366]
-transform = Transform3D(0.9967087, 0, 0.08106656, 0, 1, 0, -0.08106656, 0, 0.9967087, 8.850469, -0.2751484, -1.2157645)
+transform = Transform3D(0.9967087, 0, 0.08106656, 0, 1, 0, -0.08106656, 0, 0.9967087, 8.866808, -0.6141572, -1.0913801)
 mesh = SubResource("ArrayMesh_py86d")
 
 [node name="Plane4" type="MeshInstance3D" parent="Node3D/Z4/pared caminable test" unique_id=628806857]
-transform = Transform3D(0.9967087, 0, 0.08106656, 0, 1, 0, -0.08106656, 0, 0.9967087, 10.739463, 0.044337273, -1.4638808)
+transform = Transform3D(0.9967087, 0, 0.08106656, 0, 1, 0, -0.08106656, 0, 0.9967087, 10.755802, -0.29467154, -1.3394961)
 mesh = SubResource("ArrayMesh_py86d")
 
 [node name="Plane5" type="MeshInstance3D" parent="Node3D/Z4/pared caminable test" unique_id=957667003]
-transform = Transform3D(0.9967087, 0, 0.08106656, 0, 1, 0, -0.08106656, 0, 0.9967087, 12.536105, 0.38586092, -1.6998665)
+transform = Transform3D(0.9967087, 0, 0.08106656, 0, 1, 0, -0.08106656, 0, 0.9967087, 12.552443, 0.046851635, -1.5754817)
 mesh = SubResource("ArrayMesh_py86d")
 
 [node name="Plane8" type="MeshInstance3D" parent="Node3D/Z4/pared caminable test" unique_id=1135090086]
@@ -2814,27 +2818,27 @@ transform = Transform3D(0.9416092, 0, -0.33670774, 0, 1, 0, 0.33670774, 0, 0.941
 mesh = SubResource("ArrayMesh_py86d")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/Z4/pared caminable test" unique_id=752711325]
-transform = Transform3D(0.99320835, -0.052335985, 0.10392205, 0.0062075597, 0.91570145, 0.40182513, -0.116190866, -0.3984505, 0.9098013, 0.5218649, -0.28395176, -0.28583097)
+transform = Transform3D(0.99320835, -0.052335985, 0.10392205, 0.0062075597, 0.91570157, 0.40182513, -0.116190866, -0.3984505, 0.9098013, 0.53820264, -0.62296104, -0.16144657)
 shape = SubResource("BoxShape3D_pk0j2")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="Node3D/Z4/pared caminable test" unique_id=1195967689]
-transform = Transform3D(0.9785168, -0.18542501, 0.090141445, 0.17238298, 0.9756447, 0.13566817, -0.11310173, -0.11721442, 0.9866472, 10.71733, 0.115737915, -1.3290586)
+transform = Transform3D(0.9785168, -0.18542501, 0.090141445, 0.17238298, 0.9756449, 0.13566817, -0.11310173, -0.11721442, 0.9866472, 10.733668, -0.22327137, -1.2046742)
 shape = SubResource("BoxShape3D_emgv0")
 
 [node name="CollisionShape3D6" type="CollisionShape3D" parent="Node3D/Z4/pared caminable test" unique_id=1544823529]
-transform = Transform3D(0.99928224, -0.007462141, 0.03720565, 0.0021681495, 0.9901, 0.14034756, -0.03788449, -0.14016569, 0.98940516, 22.549425, 1.029849, -12.34406)
+transform = Transform3D(0.99928224, -0.00746214, 0.03720565, 0.0021681495, 0.9901, 0.14034756, -0.037884474, -0.14016569, 0.98940516, 22.565762, 1.1760654, -12.219677)
 shape = SubResource("BoxShape3D_tui6x")
 
 [node name="CollisionShape3D7" type="CollisionShape3D" parent="Node3D/Z4/pared caminable test" unique_id=1344821022]
-transform = Transform3D(0.960715, 0.036889374, -0.27508307, 0.0021681506, 0.9901002, 0.14034756, 0.27753723, -0.13543, 0.9511235, 24.583256, 1.0301743, -12.114864)
+transform = Transform3D(0.960715, 0.036889374, -0.27508307, 0.0021681506, 0.9901002, 0.14034756, 0.27753723, -0.13543, 0.9511235, 24.583256, 1.1453815, -12.114864)
 shape = SubResource("BoxShape3D_lpgwy")
 
 [node name="CollisionShape3D4" type="CollisionShape3D" parent="Node3D/Z4/pared caminable test" unique_id=1259658847]
-transform = Transform3D(0.9989206, 0.044634406, -0.012932241, -0.04633284, 0.9780097, -0.20334953, 0.0035716295, 0.2037286, 0.979022, 15.525128, 0.89570427, -0.5907283)
+transform = Transform3D(0.9963176, 0.059948318, 0.061313316, -0.04633286, 0.9780097, -0.20334953, -0.07215528, 0.1997593, 0.9771859, 15.505798, 0.21913767, -0.71874595)
 shape = SubResource("BoxShape3D_typkg")
 
 [node name="CollisionShape3D8" type="CollisionShape3D" parent="Node3D/Z4/pared caminable test" unique_id=575669665]
-transform = Transform3D(0.9989206, 0.044634406, -0.012932241, -0.046332903, 0.9780097, -0.20334953, 0.0035716295, 0.2037286, 0.979022, 20.825697, 3.1386957, 0.4125824)
+transform = Transform3D(0.9989206, 0.044634406, -0.012932241, -0.046332903, 0.9780097, -0.20334953, 0.0035716295, 0.2037286, 0.979022, 20.808235, 2.9079208, 0.279644)
 shape = SubResource("BoxShape3D_o8ecs")
 
 [node name="CollisionShape3D5" type="CollisionShape3D" parent="Node3D/Z4/pared caminable test" unique_id=820103432]
@@ -2887,14 +2891,15 @@ puntos_ruta = Array[Vector3]([Vector3(-45.061386, 2.2481613, -341.42758), Vector
 velocidad = 10.0
 
 [node name="PlataformaMovil2" parent="Node3D/Z4" unique_id=757674629 instance=ExtResource("17_tgtnd")]
-transform = Transform3D(0.6097483, 0, 0.79259443, 0, 1, 0, -0.79259443, 0, 0.6097483, 19.403759, 29.891365, -339.96893)
-puntos_ruta = Array[Vector3]([Vector3(19.403751, 29.891365, -385.9964), Vector3(19.403759, 29.891365, -339.96893)])
+transform = Transform3D(0.6097482, 0, 0.7925943, 0, 1, 0, -0.7925943, 0, 0.6097482, 3.8268814, 29.891365, -370.32788)
+puntos_ruta = Array[Vector3]([Vector3(3.8268814, 29.891365, -370.32788), Vector3(19.403759, 29.891365, -331.3858)])
 velocidad = 10.0
 
 [node name="PlataformaMovil3" parent="Node3D/Z4" unique_id=712926042 instance=ExtResource("17_tgtnd")]
-transform = Transform3D(-0.76512665, 0, 0.6438784, 0, 1, 0, -0.6438784, 0, -0.76512665, 19.832386, 29.891365, -308.5232)
-puntos_ruta = Array[Vector3]([Vector3(-26.068724, 29.891365, -308.52332), Vector3(64.21187, 29.891365, -308.5233)])
+transform = Transform3D(-0.7651266, 0, 0.64387834, 0, 1, 0, -0.64387834, 0, -0.7651266, 19.832386, 29.891365, -303.9612)
+puntos_ruta = Array[Vector3]([Vector3(-26.068724, 29.891365, -308.52332), Vector3(19.832386, 29.891365, -303.9612), Vector3(64.21187, 29.891365, -308.5233)])
 velocidad = 10.0
+tiempo_espera = 2.0
 
 [node name="PlataformaMovil4" parent="Node3D/Z4" unique_id=24610808 instance=ExtResource("17_tgtnd")]
 transform = Transform3D(-0.30987635, 0, 0.26077074, 0, 0.405, 0, -0.26077074, 0, -0.30987635, -15.470253, 56.290565, -223.67921)
